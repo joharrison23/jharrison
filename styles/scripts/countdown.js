@@ -6,7 +6,7 @@ function updateCountdown() {
     const timer = document.getElementById("timer");
 
     if (difference <= 0) {
-            timer.textContent = "Here they come!";
+        timer.textContent = "Here they come!";
         return;
     }
 
