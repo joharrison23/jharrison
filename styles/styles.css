@@ -16,7 +16,7 @@ body { background-image: url(../images/jungle.jpeg);
 
 h1 { background-image: url(../images/logo.png);
      background-repeat: no-repeat;
-     background-color: #4a1f26;
+     background-color: #red;
         color: #f2c1a1;
 	 font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
 	 padding-top: 20px;
